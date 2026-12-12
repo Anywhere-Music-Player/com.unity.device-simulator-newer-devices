@@ -1,0 +1,7 @@
+{
+  "name": "com.anywhere.device-simulator.devices",
+  "displayName": "Mobile Device Simulator Profiles",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Unity Device Simulator profiles for iPhone, iPad Pro and Android."
+}

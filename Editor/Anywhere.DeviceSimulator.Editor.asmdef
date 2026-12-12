@@ -1,0 +1,5 @@
+{
+    "name": "Anywhere.DeviceSimulator.Editor",
+    "rootNamespace": "Anywhere.DeviceSimulator",
+    "includePlatforms": ["Editor"]
+}
